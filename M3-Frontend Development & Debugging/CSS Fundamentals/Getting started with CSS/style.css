@@ -1,0 +1,131 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: #3a4750;
+  background: #f7f8f4;
+  line-height: 1.6;
+}
+
+header {
+  text-align: center;
+  padding: 4rem 1.5rem;
+  background: linear-gradient(180deg, #24384f, #4a6c82);
+  color: #ffffff;
+}
+
+header h1 {
+  font-size: 2.6rem;
+  margin: 0 0 0.5rem;
+}
+
+header p {
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #dce7ea;
+  margin: 0;
+}
+
+hr {
+  border: none;
+  height: 1px;
+  width: 80%;
+  margin: 0 auto;
+  background: #d8dcd3;
+}
+
+section {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}
+
+section h2 {
+  color: #1b2a3c;
+  font-size: 1.7rem;
+  margin-top: 0;
+  border-bottom: 3px solid #e0883b;
+  display: inline-block;
+  padding-bottom: 0.4rem;
+  margin-bottom: 1.2rem;
+}
+
+section p {
+  font-size: 1rem;
+  margin: 0 0 1rem;
+}
+
+section ul {
+  list-style: none;
+  padding: 0;
+}
+
+section ul li {
+  background: #eef1ea;
+  border-radius: 8px;
+  padding: 0.8rem 1rem;
+  margin-bottom: 0.7rem;
+  font-weight: 500;
+  color: #1b2a3c;
+}
+
+section ul li::before {
+  content: "▲ ";
+  color: #2f5233;
+}
+
+form {
+  background: #ffffff;
+  border: 1px solid #e4e4dc;
+  border-radius: 10px;
+  padding: 2rem;
+}
+
+form label {
+  display: block;
+  font-weight: 600;
+  color: #1b2a3c;
+  margin-bottom: 0.4rem;
+}
+
+form input {
+  width: 100%;
+  padding: 0.6rem 0.8rem;
+  margin-bottom: 1rem;
+  border: 1px solid #d8dcd3;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+form button {
+  background: #e0883b;
+  color: #ffffff;
+  border: none;
+  padding: 0.8rem 1.6rem;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+form button:hover {
+  background: #c76f28;
+}
+
+footer {
+  background: #1b2a3c;
+  color: #cfd8dc;
+  text-align: center;
+  padding: 2rem 1.5rem;
+}
+
+footer h3 {
+  color: #ffffff;
+  margin: 0 0 0.6rem;
+  text-transform: uppercase;
+  font-size: 1rem;
+}
+
+footer p {
+  margin: 0.2rem 0;
+  font-size: 0.9rem;
+}

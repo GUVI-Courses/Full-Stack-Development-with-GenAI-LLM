@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mastering CSS Selectors</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+
+        <h1 id="main-heading">Mastering CSS Selectors</h1>
+
+        <p class="subtitle">
+            Learn how CSS selectors target HTML elements and apply styles to build
+            well-structured web pages.
+        </p>
+
+        <nav>
+
+            <ul>
+
+                <li><a href="#">Home</a></li>
+
+                <li><a href="#">Lessons</a></li>
+
+                <li><a href="#">Practice</a></li>
+
+                <li><a href="#">Assignments</a></li>
+
+                <li><a href="#">Contact</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- ================= MAIN ================= -->
+
+    <main>
+
+        <!-- ================= COURSE OVERVIEW ================= -->
+
+        <section class="course-section">
+
+            <h2>Course Overview</h2>
+
+            <p>
+                CSS selectors are one of the most important concepts in web
+                development. They allow developers to identify HTML elements and
+                apply styles efficiently. Understanding selectors forms the
+                foundation for writing clean, reusable and maintainable CSS.
+            </p>
+
+            <p>
+                In this lesson, we will explore different selector types and learn
+                when each selector should be used while designing web pages.
+            </p>
+
+        </section>
+
+        <!-- ================= UNIVERSAL SELECTOR ================= -->
+
+        <section class="selector-section">
+
+            <h2>Universal Selector</h2>
+
+            <p>
+                The universal selector targets every HTML element present on the
+                webpage. It is commonly used for resetting spacing before applying
+                custom styling.
+            </p>
+
+            <div class="example-box">
+
+                <h3>Example</h3>
+
+                <p>
+                    Every element inside this webpage is affected when the universal
+                    selector is used.
+                </p>
+
+                <button>Sample Button</button>
+
+            </div>
+
+        </section>
+
+        <!-- ================= TYPE SELECTOR ================= -->
+
+        <section class="selector-section">
+
+            <h2>Type Selector</h2>
+
+            <p>
+                A type selector targets all elements having the same HTML tag.
+            </p>
+
+            <h3>This is a Heading</h3>
+
+            <p>
+                This paragraph demonstrates how a paragraph element can be styled
+                using a type selector.
+            </p>
+
+            <p>
+                Every paragraph on the page can receive identical styling using a
+                single CSS rule.
+            </p>
+
+        </section>
+
+        <!-- ================= CLASS SELECTOR ================= -->
+
+        <section class="selector-section">
+
+            <h2>Class Selector</h2>
+
+            <p>
+                Class selectors are reusable and can be applied to multiple HTML
+                elements.
+            </p>
+
+            <div>
+
+                <h3 class="highlight">
+                    HTML Fundamentals
+                </h3>
+
+                <p class="highlight">
+                    This paragraph shares the same class as the heading.
+                </p>
+
+                <button class="highlight">
+                    Practice Exercise
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- ================= ID SELECTOR ================= -->
+
+        <section class="selector-section">
+
+            <h2>ID Selector</h2>
+
+            <p>
+                ID selectors are unique and should normally be assigned to only one
+                element on a webpage.
+            </p>
+
+            <p id="important-note">
+                This paragraph has a unique ID and can be styled independently.
+            </p>
+
+        </section>
+
+        <!-- ================= GROUPING SELECTOR ================= -->
+
+        <section class="selector-section">
+
+            <h2>Grouping Selector</h2>
+
+            <p>
+                Grouping selectors allow multiple elements to share the same CSS
+                declaration.
+            </p>
+
+            <h3>Shared Styling Example</h3>
+
+            <button>Submit</button>
+
+            <button>Reset</button>
+
+            <a href="#">Read More</a>
+
+        </section>
+
+        <!-- ================= DESCENDANT SELECTOR ================= -->
+
+        <section class="selector-section">
+
+            <h2>Descendant Selector</h2>
+
+            <p>
+                Descendant selectors target elements located inside another element.
+            </p>
+
+            <div class="notes">
+
+                <h3>Student Notes</h3>
+
+                <p>
+                    This paragraph is inside the notes section.
+                </p>
+
+                <div>
+
+                    <p>
+                        This nested paragraph is also inside the notes section.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <p>
+                This paragraph is outside the notes section.
+            </p>
+
+        </section>
+
+        <!-- ================= PRACTICE LIST ================= -->
+
+        <section class="practice-area">
+
+            <h2>Practice Topics</h2>
+
+            <ul>
+
+                <li>Universal Selector</li>
+
+                <li>Type Selector</li>
+
+                <li>Class Selector</li>
+
+                <li>ID Selector</li>
+
+                <li>Grouping Selector</li>
+
+                <li>Descendant Selector</li>
+
+            </ul>
+
+        </section>
+
+        <!-- ================= STUDENT TASKS ================= -->
+
+        <section class="tasks">
+
+            <h2>Student Tasks</h2>
+
+            <article>
+
+                <h3>Task 1</h3>
+
+                <p>
+                    Apply different text colours using type selectors.
+                </p>
+
+            </article>
+
+            <article>
+
+                <h3>Task 2</h3>
+
+                <p>
+                    Create reusable classes for headings and buttons.
+                </p>
+
+            </article>
+
+            <article>
+
+                <h3>Task 3</h3>
+
+                <p>
+                    Apply styles to nested paragraphs using descendant selectors.
+                </p>
+
+            </article>
+
+        </section>
+
+        <!-- ================= QUICK REFERENCE ================= -->
+
+        <aside class="reference">
+
+            <h2>Quick Reference</h2>
+
+            <ul>
+
+                <li>* selects every element.</li>
+
+                <li>Element selects a specific HTML tag.</li>
+
+                <li>Class selects reusable elements.</li>
+
+                <li>ID selects one unique element.</li>
+
+                <li>Grouping combines multiple selectors.</li>
+
+                <li>Descendant selects nested elements.</li>
+
+            </ul>
+
+        </aside>
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <p>
+            CSS Fundamentals • Mastering CSS Selectors
+        </p>
+
+        <p>
+            Practice regularly to become confident in applying selectors correctly.
+        </p>
+
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+    <div class="app">
+        <header>
+            <h1>Weather App</h1>
+            <p>Get real-time weather updates</p>
+        </header>
+
+        <div class="search-box">
+            <div class="input-wrap">
+                <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                <input id="cityInput" type="text" placeholder="Enter city name..." autocomplete="off" aria-label="City name">
+            </div>
+            <button id="searchBtn" type="button">
+                <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i> Search
+            </button>
+        </div>
+
+        <p id="loading" role="status" aria-live="polite"></p>
+
+        <div class="weather-card">
+            <div class="main-panel">
+                <i id="weatherIcon" class="fa-solid fa-cloud-sun" aria-hidden="true"></i>
+                <div class="temp-block">
+                    <h2 id="temperature">--<span>°C</span></h2>
+                    <h3 id="condition">--</h3>
+                    <p id="cityName"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> --</p>
+                    <p id="dateTime">--</p>
+                </div>
+                <div class="feels-like">
+                    <span>Feels like</span>
+                    <strong id="feelsLike">--°C</strong>
+                </div>
+            </div>
+
+            <div class="stats">
+                <div class="stat">
+                    <i class="fa-solid fa-droplet" aria-hidden="true"></i>
+                    <h4>Humidity</h4>
+                    <p id="humidity">--%</p>
+                    <span class="bar blue"></span>
+                </div>
+                <div class="stat">
+                    <i class="fa-solid fa-wind" aria-hidden="true"></i>
+                    <h4>Wind</h4>
+                    <p id="wind">-- km/h</p>
+                    <span class="bar cyan"></span>
+                </div>
+                <div class="stat">
+                    <i class="fa-solid fa-gauge" aria-hidden="true"></i>
+                    <h4>Pressure</h4>
+                    <p id="pressure">-- hPa</p>
+                    <span class="bar green"></span>
+                </div>
+                <div class="stat">
+                    <i class="fa-solid fa-cloud" aria-hidden="true"></i>
+                    <h4>Cloud Cover</h4>
+                    <p id="cloud">--%</p>
+                    <span class="bar purple"></span>
+                </div>
+            </div>
+
+            <div class="sun-times">
+                <div><i class="fa-solid fa-sun" aria-hidden="true"></i> Sunrise <strong id="sunrise">--</strong></div>
+                <div><i class="fa-solid fa-cloud-moon" aria-hidden="true"></i> Sunset <strong id="sunset">--</strong></div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

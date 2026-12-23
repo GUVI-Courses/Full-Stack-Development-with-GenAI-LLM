@@ -1,0 +1,127 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background-color:#f4f6f9;
+    color:#333;
+}
+
+h1{
+    text-align:center;
+    color:#1f4e79;
+    margin:30px 0;
+}
+
+.sticky-nav{
+    background-color:#1f4e79;
+    padding:15px;
+    text-align:center;
+}
+
+.sticky-nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 20px;
+    font-weight:bold;
+    position:static;
+}
+
+.container{
+    width:90%;
+    max-width:900px;
+    margin:30px auto;
+}
+
+.course-card{
+    background-color:white;
+    border:1px solid #dcdcdc;
+    border-radius:10px;
+    padding:20px;
+    margin-bottom:25px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.08);
+}
+
+.course-card h2{
+    color:#1f4e79;
+    margin-bottom:15px;
+}
+
+.course-card p{
+    line-height:1.6;
+    margin-bottom:20px;
+}
+
+button{
+    background:#1f4e79;
+    color:white;
+    border:none;
+    padding:10px 18px;
+    border-radius:5px;
+}
+
+.parent{
+    background:#ececec;
+    border:2px dashed #999;
+    padding:20px;
+    margin-bottom:30px;
+}
+
+.content{
+    width:90%;
+    max-width:900px;
+    margin:40px auto;
+}
+
+.content h2{
+    margin:30px 0 15px;
+    color:#1f4e79;
+}
+
+.content p{
+    line-height:1.8;
+    margin-bottom:20px;
+}
+
+/* Static Position */
+
+.static{
+    background:#ffffff;
+}
+
+/* Relative Position */
+
+.relative{
+    background:#eef5fb;
+    position:relative;
+}
+
+/* Absolute Position */
+
+.absolute{
+    background:#fdeaea;
+}
+
+/* Fixed Button */
+
+.support-button{
+    background:#2e7d32;
+    color:white;
+    padding:15px 25px;
+    border-radius:8px;
+    position:fixed;
+    bottom:20px;
+}
+
+/* Badge */
+
+.badge{
+    background:#e53935;
+    color:white;
+    padding:5px 10px;
+    border-radius:20px;
+    font-size:13px;
+}

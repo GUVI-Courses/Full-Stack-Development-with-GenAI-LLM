@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind Layout </title>
+<!--For this we hav to use the tailwind cdn-->
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-gray-100 font-sans">
+
+    <nav class="flex flex-wrap justify-between items-center bg-white px-8 py-4">
+        <div class=" text-xl font-bold text-gray-800 ">Tailwind</div>
+        <ul class="flex-gap-6 list-none text-gray-600">
+            <li class="cursor-pointer hover:text-blue-600"> Home</li>
+             <li class="cursor-pointer hover:text-blue-600"> Features</li>
+              <li class="cursor-pointer hover:text-blue-600"> Contact</li>
+        </ul>
+    </nav>
+
+    <section class="text-center py-14 px-6">
+        <h1 class="text-3xl font-bold text-gray-800 mb-3">
+            Creating Responsives Interfaces
+        </h1>
+
+        <p class="text-gray-500 max-w-md mx-auto mb-6">
+            With Utility Layout Becomes Responsive
+        </p>
+
+        <button class="bg-blue-600 text-white px-6 py-3 rounded-md">Get Started</button>
+    </section>
+
+
+    <section class="flex flex-col sm:flex-row gap-6 max-w-4xl mx-auto px-6 pb-12">
+
+        <div class="bg-white rounded-xl p-6 flex-1">
+            <h3 class="font-semibold text-lg mb-2 text-gray-800 ">Box 1</h3>
+            <p class="text-gray-500 text-sm">This is Box1</p>
+        </div>
+
+          <div class="bg-white rounded-xl p-6 flex-1">
+            <h3 class="font-semibold text-lg mb-2 text-gray-800 ">Box 2</h3>
+            <p class="text-gray-500 text-sm">This is Box2</p>
+        </div>
+
+
+              <div class="bg-white rounded-xl p-6 flex-1">
+            <h3 class="font-semibold text-lg mb-2 text-gray-800 ">Box 3</h3>
+            <p class="text-gray-500 text-sm">This is Box3</p>
+        </div>
+
+    </section>
+
+    <section class="flex flex-col sm:flex-row items-center gap-6 max-w-3xl mx-auto px-6 pb-12 bg-white rounded-xl py-8">
+
+        <div class="w-20 h-20 bg-gray-300 rounded-full flex items-center justify-center text-gray-600">
+            photo
+        </div>
+
+        <div class="text-center sm:text-left">
+            <p class="text-gray-600 mb-2"> This is a simple Testimonal text</p>
+            <p class="font-semibold text-gray-800 ">USER Name</p>
+        </div>
+    </section>
+
+    <footer class="flex flex-col sm:flex-row justify-between items-center gap-3 bg-gray-900 text-white px-8 py-6">
+
+        <div>&copy; 2026 Tailwind </div>
+      <div class="flex gap-4">
+          <span>Privacy</span>
+        <Span>Terms</Span>
+        <span>Contact</span>
+      </div>
+    </footer>
+    
+</body>
+</html>
