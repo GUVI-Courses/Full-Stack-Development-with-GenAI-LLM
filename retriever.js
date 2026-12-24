@@ -23,11 +23,12 @@ export function retrieveDocument(queryEmbedding){
         documents[0].embedding
     );
 
-    for(let i = 1; i < documents.length; i++){
+    for(let i = 1; i< documents.length; i++){
         const score = cosineSimilarity(
-            queryEmbedding, 
+            queryEmbedding,
             documents[i].embedding
         );
+
         if(score > highestScore){
             highestScore = score;
             bestMatch = documents[i];
